@@ -12,7 +12,7 @@ android {
         minSdk = 32
         targetSdk = 35
         versionCode = 1
-        versionName = "0.1.0"
+        versionName = "0.2.0"
     }
 
     buildTypes {
@@ -34,6 +34,11 @@ android {
 dependencies {
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
-    // Add the PICO Spatial SDK dependency via the PICO Spatial Plugin / PICO CLI
-    // when opening this project in Android Studio on a PICO OS 6 workstation.
+
+    // Official PICO Spatial SDK (PICO OS 6, v6.3.4)
+    implementation(platform(libs.pico.spatial.bom))
+    implementation(libs.pico.spatial.core)
+    implementation(libs.pico.spatial.ui.platform)
+    implementation(libs.pico.spatial.ui.foundation)
+    implementation(libs.pico.spatial.ui.design)
 }

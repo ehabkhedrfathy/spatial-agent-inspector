@@ -1,0 +1,11 @@
+[versions]
+agp = "8.7.3"
+kotlin = "2.0.21"
+bom = "6.3.4"
+
+[libraries]
+pico-spatial-bom = { group = "com.pico.spatial", name = "bom", version.ref = "bom" }
+pico-spatial-core = { group = "com.pico.spatial.core", name = "core" }
+pico-spatial-ui-platform = { group = "com.pico.spatial.ui", name = "platform" }
+pico-spatial-ui-foundation = { group = "com.pico.spatial.ui", name = "foundation" }
+pico-spatial-ui-design = { group = "com.pico.spatial.ui", name = "design" }
